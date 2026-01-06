@@ -1,3 +1,5 @@
+Deployed Versel Link-: https://odisha-skills-prelims-round.vercel.app/
+Check backup link-: https://vercel.com/aryanactives-projects/odisha-skills-prelims-round/FThubLw7p2aJ1jyVzvXjZq97DHXc
 
 A1 : Apply background
 Apply the background image 2,jpg to the image1.jpg.
@@ -54,4 +56,5 @@ you can adjust the range from 0 to 1000 in increments of 50
 the two handles to adjust the slider cannot cross or overlap each other
 if you move the handel the numbers below the slider should the slider should also be updated
 initial value 400 ~ 600 
+
 

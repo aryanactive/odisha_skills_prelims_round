@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  perspective: 800px;
+}
+
+.rect {
+  width: 200px;
+  height: 100px;
+  background: crimson;
+  margin: 150px auto;
+  transform-style: preserve-3d;
+  animation: spin 4s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotateX(0deg) rotateY(0deg); }
+  to { transform: rotateX(360deg) rotateY(360deg); }
+}
+</style>
+</head>
+<body>
+
+<div class="rect"></div>
+
+</body>
+</html>

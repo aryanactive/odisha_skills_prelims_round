@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.highlight {
+  padding: 2px;
+  border-radius: 3px;
+}
+</style>
+</head>
+<body>
+
+<input type="text" id="keyword">
+<button onclick="highlight()">Search</button>
+
+<p id="text">
+Paste the provided paragraph text here exactly as given in the media file.
+</p>
+
+<script>
+function randomColor() {
+  return `hsl(${Math.random() * 360}, 100%, 70%)`;
+}
+
+function highlight() {
+  const key = document.getElementById("keyword").value;
+  const para = document.getElementById("text");
+  const text = para.innerText;
+
+  if (!key) return;
+
+  const regex = new RegExp(key, "g");
+  para.innerHTML = text.replace(regex,
+    match => `<span class="highlight" style="background:${randomColor()}">${match}</span>`
+  );
+}
+</script>
+
+</body>
+</html>

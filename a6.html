@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.container {
+  position: relative;
+  width: 600px;
+}
+
+.container img {
+  width: 100%;
+}
+
+.spotlight {
+  position: absolute;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(255,255,255,0.6) 0%, transparent 70%);
+  filter: blur(5px);
+  border-radius: 50%;
+}
+</style>
+</head>
+<body>
+
+<div class="container" id="box">
+  <img src="image.jpg">
+  <div class="spotlight" id="spot"></div>
+</div>
+
+<script>
+let size = 100;
+const spot = document.getElementById("spot");
+
+box.addEventListener("mousemove", e => {
+  spot.style.width = spot.style.height = size + "px";
+  spot.style.left = e.offsetX - size / 2 + "px";
+  spot.style.top = e.offsetY - size / 2 + "px";
+});
+
+box.addEventListener("wheel", e => {
+  size += e.deltaY < 0 ? 10 : -10;
+  if (size < 10) size = 10;
+});
+</script>
+
+</body>
+</html>
